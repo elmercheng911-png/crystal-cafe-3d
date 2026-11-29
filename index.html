@@ -21,17 +21,17 @@ canvas{display:block}
 #loading{position:fixed;bottom:12px;right:14px;color:#fff9;font-size:12px}
 .shot #hud,.shot #joy,.shot #start,.shot #loading{display:none!important}
 </style>
-<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+
 </head>
 <body>
-<div id="hud"><div class="t">09｜晶體稜光<small>CAFE CONCEPT SERIES</small></div><div id="btns"><button data-go="ext">外觀</button><button data-go="f1">1F</button><button data-go="f2">2F</button></div></div>
+<div id="hud"><div class="t">09｜晶體稜光<small>CAFE CONCEPT SERIES</small></div><div id="btns"><span id="spp" style="align-self:center;font-size:11px;opacity:.8;margin-right:4px"></span><button id="qbtn">Ultra</button><button data-go="ext">外觀</button><button data-go="f1">1F</button><button data-go="f2">2F</button></div></div>
 <div id="start"><div><h1>09 晶體稜光</h1>FLOW CAFE · 20 × 20 m · 2F<br><br>
 <b>電腦</b>：點畫面鎖定滑鼠，WASD 移動，Shift 跑步，滑鼠轉頭，Esc 釋放<br>
 <b>手機</b>：左下搖桿移動，右半邊拖曳轉頭<br>
-右上按鈕可直接傳送到外觀 / 1F / 2F<br>
+右上按鈕可傳送到外觀 / 1F / 2F；「Ultra」= RTX 5090 等級路徑追蹤（停下來會越算越清晰）<br>
 <button id="go">進入</button></div></div>
 <div id="joy"><div id="knob"></div></div>
 <div id="loading">loading…</div>
-<script type="module" src="./main.js"></script>
+<script type="module" src="./js/main.js"></script>
 </body>
 </html>
