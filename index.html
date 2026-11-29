@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>09 晶體稜光 · Crystal Cafe 3D</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#20242c;font-family:-apple-system,"Noto Sans TC","PingFang TC",sans-serif;touch-action:none;-webkit-user-select:none;user-select:none}
+canvas{display:block}
+#hud{position:fixed;left:0;right:0;top:0;padding:10px 14px;color:#fff;pointer-events:none;text-shadow:0 1px 3px #000a;display:flex;justify-content:space-between;align-items:flex-start}
+#hud .t{font-size:15px;letter-spacing:.08em}
+#hud .t small{display:block;font-size:10px;opacity:.75;letter-spacing:.3em}
+#btns{pointer-events:auto;display:flex;gap:6px}
+#btns button{background:#0008;color:#fff;border:1px solid #fff5;border-radius:16px;padding:6px 11px;font-size:13px}
+#start{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#000a;color:#fff;text-align:center;z-index:5}
+#start div{max-width:340px;padding:20px;line-height:1.7}
+#start h1{font-weight:400;letter-spacing:.15em;margin:0 0 6px;font-size:22px}
+#start button{margin-top:12px;font-size:16px;padding:10px 26px;border-radius:24px;border:0;background:#f3e3c2;color:#222}
+#joy{position:fixed;left:24px;bottom:28px;width:120px;height:120px;border-radius:50%;background:#ffffff1a;border:1px solid #fff4;display:none;z-index:3}
+#knob{position:absolute;left:38px;top:38px;width:44px;height:44px;border-radius:50%;background:#fff8}
+#loading{position:fixed;bottom:12px;right:14px;color:#fff9;font-size:12px}
+.shot #hud,.shot #joy,.shot #start,.shot #loading{display:none!important}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<div id="hud"><div class="t">09｜晶體稜光<small>CAFE CONCEPT SERIES</small></div><div id="btns"><button data-go="ext">外觀</button><button data-go="f1">1F</button><button data-go="f2">2F</button></div></div>
+<div id="start"><div><h1>09 晶體稜光</h1>FLOW CAFE · 20 × 20 m · 2F<br><br>
+<b>電腦</b>：點畫面鎖定滑鼠，WASD 移動，Shift 跑步，滑鼠轉頭，Esc 釋放<br>
+<b>手機</b>：左下搖桿移動，右半邊拖曳轉頭<br>
+右上按鈕可直接傳送到外觀 / 1F / 2F<br>
+<button id="go">進入</button></div></div>
+<div id="joy"><div id="knob"></div></div>
+<div id="loading">loading…</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
