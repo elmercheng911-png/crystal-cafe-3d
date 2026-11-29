@@ -7,7 +7,7 @@
 <style>
 html,body{margin:0;height:100%;overflow:hidden;background:#20242c;font-family:-apple-system,"Noto Sans TC","PingFang TC",sans-serif;touch-action:none;-webkit-user-select:none;user-select:none}
 canvas{display:block}
-#hud{position:fixed;left:0;right:0;top:0;padding:10px 14px;color:#fff;pointer-events:none;text-shadow:0 1px 3px #000a;display:flex;justify-content:space-between;align-items:flex-start}
+#hud{position:fixed;left:0;right:0;top:0;z-index:6;padding:10px 14px;color:#fff;pointer-events:none;text-shadow:0 1px 3px #000a;display:flex;justify-content:space-between;align-items:flex-start}
 #hud .t{font-size:15px;letter-spacing:.08em}
 #hud .t small{display:block;font-size:10px;opacity:.75;letter-spacing:.3em}
 #btns{pointer-events:auto;display:flex;gap:6px}
@@ -24,14 +24,14 @@ canvas{display:block}
 
 </head>
 <body>
-<div id="hud"><div class="t">09｜晶體稜光<small>CAFE CONCEPT SERIES</small></div><div id="btns"><span id="spp" style="align-self:center;font-size:11px;opacity:.8;margin-right:4px"></span><button id="qbtn">Ultra</button><button data-go="ext">外觀</button><button data-go="f1">1F</button><button data-go="f2">2F</button></div></div>
+<div id="hud"><div class="t">09｜晶體稜光<small>CAFE CONCEPT SERIES</small></div><div id="btns"><span id="spp" style="align-self:center;font-size:11px;opacity:.8;margin-right:4px"></span><button id="bminus" title="調暗">☀−</button><span id="bval" style="align-self:center;font-size:11px;opacity:.85;min-width:34px;text-align:center">100%</span><button id="bplus" title="調亮">☀+</button><button id="qbtn">Ultra</button><button data-go="ext">外觀</button><button data-go="f1">1F</button><button data-go="f2">2F</button></div></div>
 <div id="start"><div><h1>09 晶體稜光</h1>FLOW CAFE · 20 × 20 m · 2F<br><br>
 <b>電腦</b>：點畫面鎖定滑鼠，WASD 移動，Shift 跑步，滑鼠轉頭，Esc 釋放<br>
 <b>手機</b>：左下搖桿移動，右半邊拖曳轉頭<br>
-右上按鈕可傳送到外觀 / 1F / 2F；「Ultra」= RTX 5090 等級路徑追蹤（停下來會越算越清晰）<br>
+右上按鈕可傳送到外觀 / 1F / 2F；「Ultra」= RTX 5090 等級路徑追蹤（停下來會越算越清晰）；☀−／☀+ 調整亮度（會記住）<br>
 <button id="go">進入</button></div></div>
 <div id="joy"><div id="knob"></div></div>
 <div id="loading">loading…</div>
-<script type="module" src="./js/main.js"></script>
+<script type="module" src="./js/main.js?v=202611300000"></script>
 </body>
 </html>
